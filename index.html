@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f9edf5" />
+    <meta name="description" content="歡迎光臨草台班子。不完全專業，但會很認真地招待你。" />
+    <title>草台班子｜咖啡與甜點</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <script>try{const key='caotai-neon-intro-v1';if(!sessionStorage.getItem(key)&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.setItem(key,'played');document.documentElement.classList.add('play-neon-intro')}}catch{}</script>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <div class="site-intro" data-site-intro aria-label="草台班子霓虹開場">
+      <img class="intro-logo-outline" src="assets/images/logo-outline.png" alt="" aria-hidden="true" />
+      <img class="intro-logo-color" src="assets/images/figma-image-4.png" alt="" aria-hidden="true" />
+      <button class="intro-skip" type="button" data-intro-skip>略過動畫</button>
+    </div>
+    <button class="menu-sticker" type="button" aria-expanded="false" aria-controls="page-menu">MENU</button>
+    <aside class="bubble-overlay" id="page-menu" aria-hidden="true" aria-label="頁面跳轉選單">
+      <nav class="bubble-menu-items"><a class="bubble-pill" href="index.html" style="--bubble-tilt:-6deg;--bubble-delay:0ms">首頁 <span>↗</span></a><a class="bubble-pill" href="menu.html" style="--bubble-tilt:5deg;--bubble-delay:90ms">菜單 <span>↗</span></a><a class="bubble-pill" href="staff.html" style="--bubble-tilt:-4deg;--bubble-delay:180ms">僕人名冊 <span>↗</span></a><a class="bubble-pill" href="visit.html" style="--bubble-tilt:6deg;--bubble-delay:270ms">來店須知 <span>↗</span></a></nav>
+    </aside>
+    <button class="bubble-menu-backdrop" type="button" aria-label="關閉選單" tabindex="-1"></button>
+    <header class="site-header">
+      <a class="brand-mark" href="index.html" aria-label="草台班子首頁"><img src="assets/images/figma-image-4.png" alt="草台班子塗鴉標誌" /></a>
+      <div class="header-note"><span>CAFE &amp; DESSERT</span><strong>今天也來亂點一杯吧！</strong><b aria-hidden="true">✦</b></div>
+      <nav class="site-nav" aria-label="主要導覽"><a class="active" href="index.html">首頁</a><a href="menu.html">菜單</a><a href="staff.html">僕人名冊</a><a href="visit.html">來店須知</a></nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="歡迎光臨草台班子">
+        <div class="hero-copy">
+          <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+          <h1>歡迎光臨<br /><span>草台班子</span><b class="doodle-heart" aria-hidden="true">♡</b></h1>
+          <div class="hero-about">
+            <h2>關於草台班子</h2>
+            <p>這是一間有點荒唐、但會認真招待你的僕人咖啡館。店裡有會自己送餐的甜點，也有從草仔粿變成吉祥物的草阿貴。坐下來喝一杯，慢慢認識這群古怪又可愛的店員。</p>
+          </div>
+          <a class="button hero-visit-link" href="visit.html">來店須知 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="首頁影片與照片">
+          <div class="carousel-track">
+            <article class="slide" aria-label="1 / 3">
+              <video data-welcome-video aria-label="草台班子首頁影片" muted playsinline loop preload="metadata" poster="assets/video/welcome.jpg">
+                <source src="assets/video/welcome.mp4" type="video/mp4" />
+              </video>
+            </article>
+            <article class="slide" aria-label="2 / 3">
+              <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85" alt="咖啡與甜點的午後" />
+              <div class="slide-caption"><span>02 / 午後相伴</span><strong>咖啡與一塊蛋糕</strong></div>
+            </article>
+            <article class="slide" aria-label="3 / 3">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85" alt="手沖咖啡" />
+              <div class="slide-caption"><span>03 / 慢慢沖煮</span><strong>今天喝杯好咖啡</strong></div>
+            </article>
+          </div>
+          <div class="carousel-controls">
+            <div class="carousel-dots" role="group" aria-label="選擇影片或照片"></div>
+            <div class="carousel-video-controls" data-video-controls>
+              <button type="button" data-video-play aria-label="播放影片" title="播放影片">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path data-icon-default d="M8 4.5v15l12-7.5z" fill="currentColor" />
+                  <path data-icon-active d="M7 5h4v14H7zm6 0h4v14h-4z" fill="currentColor" />
+                </svg>
+              </button>
+              <button type="button" data-video-sound aria-label="開啟聲音" title="開啟聲音">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 9h4l5-4v14l-5-4H3z" />
+                  <path data-icon-default d="m16 9 5 6m0-6-5 6" />
+                  <path data-icon-active d="M16 9a4 4 0 0 1 0 6m3-8a7 7 0 0 1 0 10" />
+                </svg>
+              </button>
+            </div>
+            <div class="carousel-arrows">
+              <button type="button" data-prev aria-label="上一張">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" /></svg>
+              </button>
+              <button type="button" data-next aria-label="下一張">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-preview home-preview-food section-wrap" aria-labelledby="home-featured">
+        <div class="home-preview-heading">
+          <h2 id="home-featured">本店招牌</h2>
+          <div class="home-preview-actions">
+            <a href="menu.html">完整菜單 ↗</a>
+            <div class="home-preview-arrows">
+              <button type="button" data-preview-prev aria-label="上一張餐點卡" aria-controls="home-featured-cards">←</button>
+              <button type="button" data-preview-next aria-label="下一張餐點卡" aria-controls="home-featured-cards">→</button>
+            </div>
+          </div>
+        </div>
+        <div class="home-preview-cards" id="home-featured-cards">
+          <a class="home-preview-card" href="menu.html#noahs-ark">
+            <img src="assets/images/menu/諾亞方舟.png" alt="" loading="lazy" />
+            <strong>諾亞方舟</strong><span>這份甜點會自己走到你桌前。</span>
+          </a>
+          <a class="home-preview-card" href="menu.html#macaron">
+            <img src="assets/images/menu/馬卡龍.png" alt="" loading="lazy" />
+            <strong>馬卡龍</strong><span>遠從馬達加斯加來台北補眠的海豹。</span>
+          </a>
+          <a class="home-preview-card" href="menu.html#melon-soda">
+            <img src="assets/images/menu/冰淇淋密瓜蘇打.png" alt="" loading="lazy" />
+            <strong>冰淇淋密瓜蘇打</strong><span>這杯蘇打用市長獎的玻璃保溫瓶裝。</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="home-preview home-preview-staff section-wrap" aria-labelledby="home-crew">
+        <div class="home-preview-heading">
+          <h2 id="home-crew">僕人名冊</h2>
+          <div class="home-preview-actions">
+            <a href="staff.html">完整名冊 ↗</a>
+            <div class="home-preview-arrows">
+              <button type="button" data-preview-prev aria-label="上一張僕人卡" aria-controls="home-crew-cards">←</button>
+              <button type="button" data-preview-next aria-label="下一張僕人卡" aria-controls="home-crew-cards">→</button>
+            </div>
+          </div>
+        </div>
+        <div class="home-preview-cards" id="home-crew-cards">
+          <a class="home-preview-card" href="staff.html#salamander">
+            <img class="portrait-salamander" src="assets/images/staff/店員1.PNG" alt="" loading="lazy" />
+            <strong>蠑螈</strong><span>一覺醒來變成蠑螈，後來在本店找到工作。</span>
+          </a>
+          <a class="home-preview-card" href="staff.html#wei-dali">
+            <img class="portrait-wei-dali" src="assets/images/staff/店員2.PNG" alt="" loading="lazy" />
+            <strong>維大力</strong><span>每天精心打扮，施咒時背《蘭亭集序》。</span>
+          </a>
+          <a class="home-preview-card" href="staff.html#meimingzi">
+            <img class="portrait-meimingzi" src="assets/images/staff/店員3.PNG" alt="" loading="lazy" />
+            <strong>莓茗子</strong><span>每次被要求念咒語，就默默站上桌子。</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="home-first-visit section-wrap" id="visit" aria-labelledby="home-visit-title">
+        <h2 id="home-visit-title">第一次來？</h2>
+        <div><a class="button" href="visit.html">來店須知 ↗</a><a class="button" href="recruit.html">店員招募 ↗</a></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="footer-title" href="index.html">草台班子</a><p class="footer-quote"><span>蘭亭集序</span> 永和九年，歲在癸丑，暮春之初，會於會稽山陰之蘭亭，修禊事也。群賢畢至，少長咸集。此地有崇山峻嶺，茂林修竹，又有清流激湍，映帶左右，引以為流觴曲水，列坐其次。雖無絲竹管弦之盛，一觴一詠，亦足以暢敘幽情。</p><div class="footer-meta"><span>咖啡・甜點・午後</span><span>營業資訊與餐點內容以店內公告為準</span><span>© 2026 草台班子</span><span class="footer-socials"><a class="footer-social" href="https://www.instagram.com/canele_chikage?utm_source=ig_web_button_share_sheet&amp;hvrq=ZDNlZDc0MzIxNw=="><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="18" cy="6" r="1.3" fill="currentColor"/></svg> IG</a><a class="footer-social" href="https://www.facebook.com/share/g/1BzYgZKeNX/?mibextid=wwXIfr"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M13.7 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5H17V3.6c-.3 0-1.2-.1-2.3-.1-2.4 0-4 1.5-4 4.2v2.3H8v3.1h2.7v8z"/></svg> FB</a></span><a class="footer-phone" href="tel:000000000">☎ 0000-000-000</a></div><img class="footer-mascot" src="assets/images/staff/草阿貴.png" alt="" width="1321" height="790" loading="lazy" /></footer>
+  </body>
+</html>

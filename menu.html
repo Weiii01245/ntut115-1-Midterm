@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f9edf5" />
+    <meta name="description" content="草台班子咖啡館菜單：甜點、飲品與午茶。" />
+    <title>菜單｜草台班子</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <script>try{const key='caotai-neon-intro-v1';if(!sessionStorage.getItem(key)&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.setItem(key,'played');document.documentElement.classList.add('play-neon-intro')}}catch{}</script>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <div class="site-intro" data-site-intro aria-label="草台班子霓虹開場">
+      <img class="intro-logo-outline" src="assets/images/logo-outline.png" alt="" aria-hidden="true" />
+      <img class="intro-logo-color" src="assets/images/figma-image-4.png" alt="" aria-hidden="true" />
+      <button class="intro-skip" type="button" data-intro-skip>略過動畫</button>
+    </div>
+    <button class="menu-sticker" type="button" aria-expanded="false" aria-controls="page-menu">MENU</button>
+    <aside class="bubble-overlay" id="page-menu" aria-hidden="true" aria-label="頁面跳轉選單">
+      <nav class="bubble-menu-items"><a class="bubble-pill" href="index.html" style="--bubble-tilt:-6deg;--bubble-delay:0ms">首頁 <span>↗</span></a><a class="bubble-pill" href="menu.html" style="--bubble-tilt:5deg;--bubble-delay:90ms">菜單 <span>↗</span></a><a class="bubble-pill" href="staff.html" style="--bubble-tilt:-4deg;--bubble-delay:180ms">僕人名冊 <span>↗</span></a><a class="bubble-pill" href="visit.html" style="--bubble-tilt:6deg;--bubble-delay:270ms">來店須知 <span>↗</span></a></nav>
+    </aside>
+    <button class="bubble-menu-backdrop" type="button" aria-label="關閉選單" tabindex="-1"></button>
+    <header class="site-header">
+      <a class="brand-mark" href="index.html" aria-label="草台班子首頁"><img src="assets/images/figma-image-4.png" alt="草台班子塗鴉標誌" /></a>
+      <nav class="site-nav" aria-label="主要導覽"><a href="index.html">首頁</a><a class="active" href="menu.html">菜單</a><a href="staff.html">僕人名冊</a><a href="visit.html">來店須知</a></nav>
+    </header>
+    <main class="menu-page">
+        <section class="menu-banner section-wrap" data-animated-content><div class="menu-banner-copy"><p class="eyebrow">A LITTLE SOMETHING FOR YOU</p><h1>今日菜單 <span class="doodle-heart" aria-hidden="true">♡</span></h1><p>今天想來點什麼？</p></div><span class="banner-spark" aria-hidden="true">✦</span></section>
+      <div class="menu-text-loop" data-text-loop role="img" aria-label="變好吃的魔法 真的">
+        <svg viewBox="0 0 1200 200" aria-hidden="true" focusable="false">
+          <path class="menu-text-loop-shadow" d="M -120 100 Q 120 25 360 100 T 840 100 T 1320 100" />
+          <path class="menu-text-loop-ribbon" data-loop-track d="M -120 92 Q 120 17 360 92 T 840 92 T 1320 92" />
+          <text class="menu-text-loop-words"><textPath data-loop-head href="#menu-text-loop-path" startOffset="0"></textPath></text>
+          <text class="menu-text-loop-words"><textPath data-loop-tail href="#menu-text-loop-path" startOffset="0"></textPath></text>
+          <path id="menu-text-loop-path" class="menu-text-loop-guide" d="M -120 92 Q 120 17 360 92 T 840 92 T 1320 92" />
+        </svg>
+      </div>
+      <section class="menu-content section-wrap" aria-label="菜單品項">
+        <div class="menu-intro" data-animated-content><div><p class="eyebrow">SWEETS &amp; SAVORY</p><h2>菜單小目錄</h2></div><p>品項價格依店家公告更新<br />點擊品項查看 detail</p></div>
+        <div class="filters" role="group" aria-label="菜單分類" data-animated-content>
+          <button class="filter-button active" data-filter="all" aria-pressed="true">全部 <span>11</span></button>
+          <button class="filter-button" data-filter="dessert" aria-pressed="false">甜點 <span>05</span></button>
+          <button class="filter-button" data-filter="savory" aria-pressed="false">鹹食 <span>03</span></button>
+          <button class="filter-button" data-filter="drink" aria-pressed="false">飲品 <span>02</span></button>
+          <button class="filter-button" data-filter="other" aria-pressed="false">其他 <span>01</span></button>
+        </div>
+        <div class="menu-grid">
+          <button class="menu-card" type="button" data-category="drink" data-menu-detail data-detail="熱可可" data-story-id="menu-story-4" data-animated-content style="--content-delay:0ms">
+            <img src="assets/images/menu/熱可可.png" alt="熱可可" loading="lazy" />
+            <span class="menu-card-copy"><span><span class="card-category">DRINK</span><strong>熱可可</strong></span><span class="price">$321</span><span class="menu-card-hint">點擊查看 detail</span></span>
+          </button>
+          <button class="menu-card" type="button" data-category="drink" data-menu-detail id="melon-soda" data-detail="冰淇淋密瓜蘇打" data-story-id="menu-story-5" data-animated-content style="--content-delay:70ms">
+            <img src="assets/images/menu/冰淇淋密瓜蘇打.png" alt="冰淇淋密瓜蘇打" loading="lazy" />
+            <span class="menu-card-copy"><span><span class="card-category">DRINK</span><strong>冰淇淋密瓜蘇打</strong></span><span class="price">$420</span><span class="menu-card-hint">點擊查看 detail</span></span>
+          </button>
+          <button class="menu-card" type="button" data-category="dessert" data-menu-detail id="noahs-ark" data-detail="諾亞方舟" data-story-id="menu-story-1" data-animated-content style="--content-delay:0ms">
+            <img src="assets/images/menu/諾亞方舟.png" alt="諾亞方舟" loading="lazy" />
+            <span class="menu-card-copy"><span><span class="card-category">DESSERT</span><strong>諾亞方舟</strong></span><span class="price">非賣品</span><span class="menu-card-hint">點擊查看 detail</span></span>
+          </button>
+          <button class="menu-card" type="button" data-category="dessert" data-menu-detail id="macaron" data-detail="馬卡龍" data-story-id="menu-story-2" data-animated-content style="--content-delay:70ms">
+            <img src="assets/images/menu/馬卡龍.png" alt="馬卡龍" loading="lazy" />
+            <span class="menu-card-copy"><span><span class="card-category">DESSERT</span><strong>馬卡龍</strong></span><span class="price">本人說五十塊</span><span class="menu-card-hint">點擊查看 detail</span></span>
+          </button>
+          <button class="menu-card" type="button" data-category="other" data-menu-detail data-detail="桔醬小子" data-story-id="menu-story-3" data-animated-content style="--content-delay:140ms">
+            <img src="assets/images/menu/桔醬小子.png" alt="桔醬小子" loading="lazy" />
+            <span class="menu-card-copy"><span><span class="card-category">食物</span><strong>桔醬小子</strong></span><span class="price">新埔給的獎金$6000</span><span class="menu-card-hint">點擊查看 detail</span></span>
+          </button>
+          <button class="menu-card" type="button" data-category="dessert" data-menu-detail data-detail="可麗餅" data-story-id="menu-story-12" data-animated-content style="--content-delay:0ms"><img src="assets/images/menu/可麗餅.png" alt="可麗餅" loading="lazy" /><span class="menu-card-copy"><span><span class="card-category">DESSERT</span><strong>可麗餅</strong></span><span class="price">$120</span><span class="menu-card-hint">點擊查看 detail</span></span></button>
+          <button class="menu-card" type="button" data-category="dessert" data-menu-detail data-detail="造型巧克力" data-story-id="menu-story-8" data-animated-content style="--content-delay:70ms"><img src="assets/images/menu/造型巧克力.png" alt="造型巧克力" loading="lazy" /><span class="menu-card-copy"><span><span class="card-category">DESSERT</span><strong>造型巧克力</strong></span><span class="price">$150</span><span class="menu-card-hint">點擊查看 detail</span></span></button>
+          <button class="menu-card" type="button" data-category="dessert" data-menu-detail data-detail="冰 chilling" data-story-id="menu-story-9" data-animated-content style="--content-delay:140ms"><img src="assets/images/menu/冰chilling.png" alt="冰 chilling" loading="lazy" /><span class="menu-card-copy"><span><span class="card-category">DESSERT</span><strong>冰 chilling</strong></span><span class="price">$80</span><span class="menu-card-hint">點擊查看 detail</span></span></button>
+          <button class="menu-card" type="button" data-category="savory" data-menu-detail data-detail="漢堡排" data-story-id="menu-story-10" data-animated-content style="--content-delay:210ms"><img src="assets/images/menu/漢堡排.png" alt="漢堡排" loading="lazy" /><span class="menu-card-copy"><span><span class="card-category">SAVORY</span><strong>漢堡排</strong></span><span class="price">$350</span><span class="menu-card-hint">點擊查看 detail</span></span></button>
+          <button class="menu-card" type="button" data-category="savory" data-menu-detail data-detail="有料的釣魚燒" data-story-id="menu-story-7" data-animated-content style="--content-delay:280ms"><img src="assets/images/menu/有料的章魚燒.png" alt="有料的釣魚燒" loading="lazy" /><span class="menu-card-copy"><span><span class="card-category">SAVORY</span><strong>有料的釣魚燒</strong></span><span class="price">$60</span><span class="menu-card-hint">點擊查看 detail</span></span></button>
+          <button class="menu-card" type="button" data-category="savory" data-menu-detail data-detail="咖哩犯" data-story-id="menu-story-6" data-animated-content style="--content-delay:350ms"><img src="assets/images/menu/咖哩犯.png" alt="咖哩犯" loading="lazy" /><span class="menu-card-copy"><span><span class="card-category">SAVORY</span><strong>咖哩犯</strong></span><span class="price">$230</span><span class="menu-card-hint">點擊查看 detail</span></span></button>
+        </div>
+        <template id="menu-story-5">
+          <p>就是一杯普通的冰淇淋密瓜蘇打，比較特別的是杯具使用了店內某位員工高中時獲得的市長獎獎品—玻璃保溫瓶。由於擔心每天帶出門使用，總有一天會碎在包包裡，乾脆拿來店裡當杯子。</p>
+          <p>雖然不知道為什麼放在店裡就比較安全，但還請各位小心使用。</p>
+          <p>畢竟這可是市長獎。</p>
+        </template>
+        <template id="menu-story-4">
+          <p>就是一杯普通的熱可可，唯一的特別之處，是裡面加入了致死量的、長得像枕頭的棉花糖。</p>
+          <p>喝起來也確實只是普通的熱可可，味道沒有任何異常。然而，不知為何，設計系學生飲用後通常會當場陷入昏睡，且短時間內完全沒有醒來的跡象。</p>
+          <p>目前尚不清楚究竟是棉花糖的問題，還是設計系學生本來就缺乏睡眠。</p>
+          <p>本店傾向認為是後者。</p>
+        </template>
+        <template id="menu-story-1">
+          <p>前職為女僕咖啡廳的妹抖，離職後來到本店應徵，但本人似乎已經不想再當妹抖了。在店長的推薦下，轉而成為本店招牌甜品「香蕉船」的衍生品種——「諾亞方舟」。</p>
+          <p>由於長有雙腳，即使員工偷懶，也能自行走到客人桌前，確保餐點準時送達。可謂是本店最可靠的甜品之一。</p>
+          <p>不過，最近有店員發現，諾亞方舟似乎與店內某位白毛員工長得一模一樣，甚至連上一份工作的經歷都驚人地相似。面對這項發現，當事人至今沒有給出任何合理解釋。</p>
+          <p>所以你到底是來當甜品的，還是來上班的？而且為什麼兩邊都有你的薪水？</p>
+        </template>
+        <template id="menu-story-2">
+          <p>來自馬達加斯加的海豹，為了尋找能夠安穩入睡的秘訣而遠赴台北，卻在因緣際會下被誤認為馬卡龍，成為了本店的甜品之一。</p>
+          <p>由於台北人口密集，牠睡得十分香甜。不過店員們至今仍相當擔心，牠究竟是真的睡得很好，還是已經二氧化碳中毒了。</p>
+        </template>
+        <template id="menu-story-3">
+          <p>誕生於新埔，為某群大學生一年級下學期的專題產物。原本肩負著專題的重要使命，卻在專題結束後便銷聲匿跡，至今下落不明。</p>
+          <p>據說創造桔醬小子的組員們曾獲得一筆新臺幣三千元的經費，似乎是作為後續策展使用的基金。然而，原定負責對接的另一方遲遲沒有聯絡，導致整件事情至今毫無下文。</p>
+          <p>目前桔醬小子的未來、策展計畫，以及那三千塊究竟該何去何從，仍是未解之謎。</p>
+        </template>
+        <template id="menu-story-6">
+          <p>原本應該只是一份普通的咖哩飯，不知道哪個戰犯連蛋都沒打就直接整顆丟進去。製作過程令人匪夷所思，成品看起來有點燒焦，讓人不禁懷疑這東西究竟能不能吃。</p>
+        </template>
+        <template id="menu-story-7">
+          <p>如其名，是一份貨真價實、非常有料的釣魚燒。</p>
+          <p>本店秉持著經濟實惠、絕不偷工減料的精神，在製作過程中毫不手軟地加入大量餡料，甚至多到連外皮都快包不住了。每一口都能吃到滿滿的誠意，至於成本問題，似乎從來不在製作者的考慮範圍內。</p>
+          <p>店內曾發生過以下對話：</p>
+          <p>「我們店釣魚燒的成本好高啊，你知道為什麼嗎？」</p>
+          <p>「我怎麼知道。」</p>
+          <p>總之，料是不可能減的，成本就交給店長煩惱吧。</p>
+        </template>
+        <template id="menu-story-8">
+          <p>本店少數真正具有女僕咖啡廳氣息的料理，也是目前最接近正常僕咖水準的甜品之一。</p>
+          <p>外觀精緻，充滿了滿滿的萌系元素。與店內其他來歷不明、製作過程令人擔憂的餐點相比，這道甜品可說是難得的正常存在。</p>
+          <p>雖然不知道為什麼本店最像女僕咖啡廳的東西竟然是巧克力，但至少這次不用擔心食物會自己走路，或是吃完之後發生什麼意外。</p>
+          <p>……我們店原來是女僕咖啡廳啊？</p>
+        </template>
+        <template id="menu-story-9">
+          <p>由超大顆藍莓與超大顆腰果搭配而成的冰淇淋，光是看著就能感受到一股悠閒自在的氣息。</p>
+          <p>不知道是不是配料擺放位置的關係，這份冰淇淋看起來正在對客人微笑，有種下一秒就要戴上墨鏡、拎著行李去墾丁度假的感覺。</p>
+          <p>與店內其他身世坎坷或充滿安全疑慮的餐點不同，這位似乎完全沒有任何煩惱，每天只想著要去哪裡放鬆。</p>
+          <p>總之，冰淇淋本人非常 chill。</p>
+        </template>
+        <template id="menu-story-10">
+          <p>就是一份普通的漢堡排，味道很好，沒有什麼特別值得挑剔的地方。</p>
+          <p>唯一的問題是，不知道出於什麼原因，這份漢堡排被做成了老鼠的造型。</p>
+          <p>雖然造型還算可愛，但在台北推出這種料理真的沒問題嗎？畢竟這裡最不缺的東西之一就是老鼠，尤其到了晚上，街道上更是隨處可見。</p>
+          <p>本店在此鄭重聲明，料理所使用的肉品與台北街頭的老鼠沒有任何關係。</p>
+          <p>至於味道如何，目前尚未有人願意以身試法，店內也沒有人願意承認自己是這道料理的製作者。</p>
+        </template>
+        <template id="menu-story-12">
+          <p>一份正常的可麗餅。</p>
+          <p>沒有奇怪的製作過程，沒有不為人知的身世，也沒有任何值得懷疑的地方。無論是外觀、口味還是原料，都只是一份再普通不過的可麗餅。</p>
+          <p>幹嘛？正常的東西不能賣嗎？</p>
+        </template>
+        <dialog class="menu-detail" data-menu-dialog aria-labelledby="menu-detail-title">
+          <button class="menu-detail-close" type="button" aria-label="關閉詳情">×</button>
+          <div class="menu-detail-scroll" tabindex="0" role="region" aria-label="餐點內容">
+            <div class="menu-detail-image"><img data-menu-detail-image alt="" /></div>
+            <div class="menu-detail-copy">
+              <p class="eyebrow">MENU DETAIL</p>
+              <h2 id="menu-detail-title" data-menu-detail-title></h2>
+              <div class="menu-detail-description" data-menu-detail-description><p>品項詳細介紹與價格依店家公告更新。</p></div>
+            </div>
+          </div>
+        </dialog>
+        <p class="menu-note">以上品項與價格為網頁示意資料，正式營業前請替換為店家資訊。</p>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="footer-title" href="index.html">草台班子</a><p class="footer-quote"><span>蘭亭集序</span> 永和九年，歲在癸丑，暮春之初，會於會稽山陰之蘭亭，修禊事也。群賢畢至，少長咸集。此地有崇山峻嶺，茂林修竹，又有清流激湍，映帶左右，引以為流觴曲水，列坐其次。雖無絲竹管弦之盛，一觴一詠，亦足以暢敘幽情。</p><div class="footer-meta"><span>咖啡・甜點・午後</span><span>營業資訊與餐點內容以店內公告為準</span><span>© 2026 草台班子</span><span class="footer-socials"><a class="footer-social" href="https://www.instagram.com/canele_chikage?utm_source=ig_web_button_share_sheet&amp;hvrq=ZDNlZDc0MzIxNw=="><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="18" cy="6" r="1.3" fill="currentColor"/></svg> IG</a><a class="footer-social" href="https://www.facebook.com/share/g/1BzYgZKeNX/?mibextid=wwXIfr"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M13.7 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5H17V3.6c-.3 0-1.2-.1-2.3-.1-2.4 0-4 1.5-4 4.2v2.3H8v3.1h2.7v8z"/></svg> FB</a></span><a class="footer-phone" href="tel:000000000">☎ 0000-000-000</a></div><img class="footer-mascot" src="assets/images/staff/草阿貴.png" alt="" width="1321" height="790" loading="lazy" /></footer>
+  </body>
+</html>
