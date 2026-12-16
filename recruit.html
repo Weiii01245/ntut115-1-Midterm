@@ -58,7 +58,10 @@
         <p>留下聯絡方式和有興趣的工作，方便店方聯繫。職缺、班別與薪資以店內公告為準。</p>
         <form class="recruit-form" data-recruit-form action="/api/applications" method="post">
           <label>姓名或稱呼<input name="name" autocomplete="name" required maxlength="60" /></label>
-          <label>聯絡 Email<input type="email" name="email" autocomplete="email" required maxlength="254" /></label>
+          <div class="recruit-email-field">
+            <label>聯絡 Email<input type="email" name="email" autocomplete="email" required maxlength="254" pattern="[^\s@]+@[^\s@]+[.][^\s@]+" aria-describedby="recruit-email-error" /></label>
+            <p id="recruit-email-error" class="recruit-field-error" aria-live="polite"></p>
+          </div>
           <label>希望應徵的工作
             <select name="role" required>
               <option value="">請選擇</option>
@@ -67,7 +70,10 @@
               <option>兩者皆可</option>
             </select>
           </label>
-          <label>可配合時段（選填）<input name="availability" maxlength="120" placeholder="例如週六下午" /></label>
+          <div>
+            <label>可配合時段（選填）<input name="availability" maxlength="120" placeholder="例如週六下午" pattern="(?!\s*(?:無|沒有)\s*$).*" aria-describedby="recruit-availability-error" /></label>
+            <p id="recruit-availability-error" class="recruit-field-error" aria-live="polite"></p>
+          </div>
           <label class="recruit-form-wide">簡短自我介紹（選填）<textarea name="intro" rows="4" maxlength="1000"></textarea></label>
           <label class="recruit-consent recruit-form-wide"><input type="checkbox" name="consent" value="yes" required />我同意草台班子使用以上資料處理本次應徵及聯繫。</label>
           <div class="recruit-form-wide">
