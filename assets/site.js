@@ -3,6 +3,46 @@ if (recruitForm) {
   const submit = recruitForm.querySelector('button[type="submit"]');
   const status = recruitForm.querySelector('[data-recruit-status]');
   const endpoint = recruitForm.getAttribute('action');
+  const email = recruitForm.elements.namedItem('email');
+  const emailError = recruitForm.querySelector('#recruit-email-error');
+  if (email && emailError) {
+    const updateEmailError = () => {
+      const message = email.validity.valueMissing
+        ? '請填寫聯絡 Email。'
+        : email.validity.valid ? '' : '請輸入有效的 Email，例如 name@example.com。';
+      emailError.textContent = message;
+      email.setAttribute('aria-invalid', String(Boolean(message)));
+    };
+    email.addEventListener('invalid', updateEmailError);
+    email.addEventListener('blur', () => {
+      if (email.value || emailError.textContent) updateEmailError();
+    });
+    email.addEventListener('input', () => {
+      if (emailError.textContent) updateEmailError();
+    });
+    recruitForm.addEventListener('reset', () => {
+      emailError.textContent = '';
+      email.removeAttribute('aria-invalid');
+    });
+  }
+  const availability = recruitForm.elements.namedItem('availability');
+  const availabilityError = recruitForm.querySelector('#recruit-availability-error');
+  if (availability && availabilityError) {
+    const updateAvailabilityError = () => {
+      const invalid = availability.validity.patternMismatch;
+      availabilityError.textContent = invalid ? '同學這班還上嗎' : '';
+      availability.setAttribute('aria-invalid', String(invalid));
+    };
+    availability.addEventListener('blur', updateAvailabilityError);
+    availability.addEventListener('invalid', updateAvailabilityError);
+    availability.addEventListener('input', () => {
+      if (availabilityError.textContent) updateAvailabilityError();
+    });
+    recruitForm.addEventListener('reset', () => {
+      availabilityError.textContent = '';
+      availability.removeAttribute('aria-invalid');
+    });
+  }
   let sendApplication;
   const sendLocally = async (fields) => {
     const response = await fetch(endpoint, {
@@ -41,7 +81,7 @@ if (recruitForm) {
         return;
       }
       recruitForm.reset();
-      status.textContent = `已收到應徵。收件編號：${result.id}`;
+      status.textContent = '已收到應徵。';
     } catch {
       status.textContent = '無法確認是否收到應徵。請先確認收件紀錄再重試。';
     } finally {

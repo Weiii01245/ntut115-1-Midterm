@@ -416,8 +416,11 @@ html.play-neon-intro .intro-logo-color{animation:neon-color-ignite 1.45s steps(1
 .recruit-apply .button{background:white}
 .recruit-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
 .recruit-form label{display:grid;gap:5px;font-weight:700}
+.recruit-field-error{margin:5px 0 0;color:#931341;font-size:.9rem}
+.recruit-field-error:empty{margin:0}
 .recruit-form :is(input:not([type="checkbox"]),select,textarea){width:100%;padding:8px 10px;border:2px solid var(--border);border-radius:10px;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 .recruit-form textarea{resize:vertical}
+.recruit-form input[aria-invalid="true"]{border-color:#931341}
 .recruit-form-wide{grid-column:1/-1}
 .recruit-form .recruit-consent{display:flex;align-items:baseline;font-weight:400}
 .recruit-consent input{accent-color:var(--pink-strong)}
