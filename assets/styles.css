@@ -113,10 +113,10 @@ body::before,body::after{display:none}
 .bubble-overlay.open{opacity:1;visibility:visible;transition:opacity .28s,visibility 0s}
 .bubble-overlay{overflow-y:auto;overscroll-behavior:contain}
 html{scrollbar-gutter:stable}
-html:has(body.menu-open,.menu-detail[open]),
+html:has(body.menu-open,.menu-detail[open],.staff-detail[open],.staff-full-art[open]),
 body.menu-open,
-body:has(.menu-detail[open]){overflow:hidden}
-.menu-detail-scroll{overscroll-behavior:contain}
+body:has(.menu-detail[open],.staff-detail[open],.staff-full-art[open]){overflow:hidden}
+.menu-detail-scroll,.staff-detail,.staff-detail-copy,.staff-full-art{overscroll-behavior:contain}
 .bubble-menu-items{width:min(680px,100%);display:grid;gap:14px;justify-items:center}
 .bubble-pill{width:min(590px,100%);min-height:clamp(84px,13vh,132px);padding:12px clamp(22px,6vw,60px);display:flex;justify-content:center;align-items:center;gap:18px;border:4px solid var(--border);border-radius:999px;background:#fffaff;color:var(--ink);box-shadow:6px 7px 0 var(--border);font-size:clamp(27px,6vw,54px);font-weight:900;letter-spacing:.04em;text-align:center;opacity:0;transform:scale(.08) rotate(var(--bubble-tilt)) translateY(40px);transition:transform .48s cubic-bezier(.2,.9,.25,1.3),opacity .22s,background .2s,color .2s;transition-delay:0ms}
 .bubble-overlay.open .bubble-pill{opacity:1;transform:scale(1) rotate(var(--bubble-tilt)) translateY(0);transition-delay:var(--bubble-delay)}
