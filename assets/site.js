@@ -3,14 +3,29 @@ if (recruitForm) {
   const submit = recruitForm.querySelector('button[type="submit"]');
   const status = recruitForm.querySelector('[data-recruit-status]');
   const endpoint = recruitForm.getAttribute('action');
-  const checkRecruitService = async () => {
+  let sendApplication;
+  const sendLocally = async (fields) => {
+    const response = await fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(fields),
+    });
+    const result = await response.json();
+    return response.ok ? result : { message: result.message };
+  };
+
+  const connectRecruitService = async () => {
     try {
-      const response = await fetch(endpoint, { cache: 'no-store' });
-      const result = await response.json();
-      if (!response.ok || result.accepting !== true) throw new Error();
-      submit.disabled = false;
+      if (['127.0.0.1', 'localhost'].includes(window.location.hostname)) {
+        const response = await fetch(endpoint, { cache: 'no-store' });
+        if (response.ok && (await response.json()).accepting === true) sendApplication = sendLocally;
+      } else if (window.location.protocol === 'https:') {
+        const { createFirebaseRecruitSender } = await import('./firebase-recruit.js');
+        sendApplication = await createFirebaseRecruitSender();
+      }
+      submit.disabled = !sendApplication;
     } catch {
-      // Static previews leave the submit button disabled.
+      // Leave the form disabled when the configured service is unavailable.
     }
   };
 
@@ -20,13 +35,8 @@ if (recruitForm) {
     submit.disabled = true;
     status.textContent = '正在送出應徵…';
     try {
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(Object.fromEntries(new FormData(recruitForm))),
-      });
-      const result = await response.json();
-      if (!response.ok || !result.id) {
+      const result = await sendApplication(Object.fromEntries(new FormData(recruitForm)));
+      if (!result.id) {
         status.textContent = result.message ?? '目前無法送出，請稍後再試。';
         return;
       }
@@ -38,7 +48,7 @@ if (recruitForm) {
       submit.disabled = false;
     }
   });
-  checkRecruitService();
+  connectRecruitService();
 }
 
 const siteIntro = document.querySelector('[data-site-intro]');
